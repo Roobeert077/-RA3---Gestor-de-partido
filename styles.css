@@ -1,0 +1,192 @@
+*{ box-sizing:border-box; }
+
+:root{
+  --bg:#0b0f16;
+  --panel:#111827;
+  --line:rgba(255,255,255,.12);
+  --text:#e5e7eb;
+  --muted:#a7b0c2;
+
+  --accent:#f97316;
+  --ok:#22c55e;
+  --danger:#ef4444;
+}
+
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+.header{
+  text-align:center;
+  padding:18px 14px 10px;
+  border-bottom:1px solid var(--line);
+}
+
+.sub{ color:var(--muted); margin-top:6px; }
+
+.container{
+  max-width:980px;
+  margin:0 auto;
+  padding:14px;
+  display:grid;
+  gap:14px;
+}
+
+.panel{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:14px;
+}
+
+h2{ margin:0 0 10px; }
+h3{ margin:0 0 8px; color:var(--muted); }
+
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:10px;
+  padding:10px;
+  border:1px dashed var(--line);
+  border-radius:12px;
+  margin-bottom:12px;
+}
+
+.tag{ font-size:12px; color:var(--muted); }
+
+.scoreboard{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.team{
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:12px;
+  background:rgba(255,255,255,.03);
+}
+
+.points{
+  font-size:50px;
+  margin:0;
+  font-weight:800;
+  color:var(--accent);
+}
+
+.buttons{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  margin-top:10px;
+}
+
+.btn{
+  padding:10px 12px;
+  border-radius:10px;
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.06);
+  color:var(--text);
+  cursor:pointer;
+}
+
+.btn:hover{ background:rgba(255,255,255,.1); }
+
+.accent{
+  background:rgba(249,115,22,.25);
+  border-color:rgba(249,115,22,.45);
+}
+
+.dark{
+  background:#0f172a;
+}
+
+.danger{
+  background:rgba(239,68,68,.25);
+  border-color:rgba(239,68,68,.45);
+}
+
+.actions{
+  margin-top:12px;
+  display:flex;
+  gap:10px;
+  justify-content:flex-end;
+}
+
+.msg{
+  margin-top:12px;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid var(--line);
+  color:var(--muted);
+}
+
+.msg.ok{ color:var(--ok); }
+.msg.warn{ color:#fbbf24; }
+.msg.bad{ color:#fb7185; }
+
+.form .row{
+  display:grid;
+  grid-template-columns:1.3fr 1fr auto;
+  gap:10px;
+}
+
+.field label{
+  display:block;
+  font-size:13px;
+  margin-bottom:6px;
+  color:var(--muted);
+}
+
+input, select{
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.06);
+  color:var(--text);
+}
+
+.lists{
+  margin-top:12px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.list{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:grid;
+  gap:8px;
+}
+
+.list li{
+  display:flex;
+  justify-content:space-between;
+  padding:10px;
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+
+.smallBtn{
+  padding:6px 10px;
+  border-radius:8px;
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.06);
+  color:var(--text);
+  cursor:pointer;
+}
+
+.footer{
+  text-align:center;
+  padding:14px;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+}

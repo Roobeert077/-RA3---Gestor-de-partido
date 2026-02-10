@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marcador Básquet - Amistoso</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="header">
+    <h1>Gestor de partido (Básquet)</h1>
+    <p class="sub">Marcador y jugadores · partido amistoso</p>
+  </header>
+
+  <main class="container">
+    <section class="panel" aria-labelledby="tMarcador">
+      <h2 id="tMarcador">Marcador</h2>
+
+      <div class="topbar">
+        <div>
+          <span class="tag">Cuarto</span>
+          <strong id="qText">Q1</strong>
+        </div>
+
+        <div>
+          <span class="tag">Tiempo</span>
+          <strong id="timeText">10:00</strong>
+        </div>
+
+        <div class="miniActions">
+          <button class="btn" id="btnTick">-10s</button>
+          <button class="btn" id="btnResetTime">Reset tiempo</button>
+        </div>
+      </div>
+
+      <div class="scoreboard">
+        <article class="team">
+          <h3>Local</h3>
+          <p class="points" id="ptsA">0</p>
+
+          <div class="buttons">
+            <button class="btn" id="a1">Tiro libre (+1)</button>
+            <button class="btn" id="a2">Canasta (+2)</button>
+            <button class="btn" id="a3">Triple (+3)</button>
+          </div>
+        </article>
+
+        <article class="team">
+          <h3>Visitante</h3>
+          <p class="points" id="ptsB">0</p>
+
+          <div class="buttons">
+            <button class="btn" id="b1">Tiro libre (+1)</button>
+            <button class="btn" id="b2">Canasta (+2)</button>
+            <button class="btn" id="b3">Triple (+3)</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="actions">
+        <button class="btn dark" id="btnQuarter">Fin de cuarto</button>
+        <button class="btn danger" id="btnReset">Reiniciar partido</button>
+      </div>
+
+      <p id="msg" class="msg" aria-live="polite">Arrancamos cuando queráis.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="tPlayers">
+      <h2 id="tPlayers">Jugadores</h2>
+
+      <form id="form" class="form">
+        <div class="row">
+          <div class="field">
+            <label for="playerName">Nombre</label>
+            <input id="playerName" type="text" placeholder="Ej: Jordi">
+          </div>
+
+          <div class="field">
+            <label for="playerTeam">Equipo</label>
+            <select id="playerTeam">
+              <option value="A">Local</option>
+              <option value="B">Visitante</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn accent">Añadir</button>
+        </div>
+
+        <p id="fb" class="msg small" aria-live="polite"></p>
+      </form>
+
+      <div class="lists">
+        <div>
+          <h3>Local</h3>
+          <ul id="listA" class="list"></ul>
+        </div>
+
+        <div>
+          <h3>Visitante</h3>
+          <ul id="listB" class="list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Robert Vidal</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
